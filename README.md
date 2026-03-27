@@ -40,3 +40,7 @@ y = 20;
 - Frontend: Flex (Lexer), Bison (Parser)
 - Backend: x86-64 Assembly
 - Language: C
+
+### 參考資料
+https://keleshev.com/one-pass-compiler-primer
+https://keleshev.com/abstract-syntax-tree-an-example-in-c/
